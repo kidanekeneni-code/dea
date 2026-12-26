@@ -1,1 +1,9 @@
-# deaComing soon.By Keneni Kidane.
+# dea
+
+Coming soon.
+
+## Status
+
+- In development
+
+By Keneni Kidane.
